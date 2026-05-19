@@ -2,7 +2,7 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-const BASE_URL = 'http://localhost:5175';
+const BASE_URL = 'http://localhost:5173';
 const SCREENSHOT_DIR = './screenshots';
 const AUTH_FILE = 'playwright/.auth/user.json';
 

@@ -2,7 +2,7 @@
   "cookies": [],
   "origins": [
     {
-      "origin": "http://localhost:5175",
+      "origin": "http://localhost:5173",
       "localStorage": [
         {
           "name": "theme",
@@ -10,11 +10,11 @@
         },
         {
           "name": "token",
-          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMDUwNGEyNWIwYzU0MDZkMDZmMmJiNCIsImlhdCI6MTc3ODk0OTEwMCwiZXhwIjoxNzg2NzI1MTAwfQ.ePPi1h8dA9AAEVNj3Ij9ZiAEpL97X7vmC_Rg1q8hO1E"
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMGNhMGUyYWQxNjRiZWRmNDIzZDRmNCIsImlhdCI6MTc3OTIxNDY5OSwiZXhwIjoxNzg2OTkwNjk5fQ.UNlorg9Jw6FaqMnx1ynKdgvYSn4dUX6NlLLjD9s8hH0"
         },
         {
           "name": "user",
-          "value": "{\"_id\":\"6a0504a25b0c5406d06f2bb4\",\"name\":\"System Admin\",\"email\":\"admin@inventrack.com\",\"password\":\"$2b$12$l6I6DIjRZbdDixWAKFSGKe7SUDlF1kKsqXPh0xgzE2Yi1K3h.8lAa\",\"role\":\"Admin\",\"createdAt\":\"2026-05-13T23:09:22.429Z\",\"updatedAt\":\"2026-05-13T23:09:22.429Z\",\"__v\":0}"
+          "value": "{\"_id\":\"6a0ca0e2ad164bedf423d4f4\",\"name\":\"System Admin\",\"email\":\"admin@inventrack.com\",\"password\":\"$2b$12$hxaQj7B0qjqNefT/Yv6A/uaP0El2gcdWmxtBm13ZXm7reiSC68kL2\",\"role\":\"Admin\",\"createdAt\":\"2026-05-19T17:41:54.888Z\",\"updatedAt\":\"2026-05-19T17:41:54.888Z\",\"__v\":0}"
         }
       ]
     }
